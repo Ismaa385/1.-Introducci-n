@@ -1,0 +1,9 @@
+ body {background-color: aqua;font-family: Arial, Helvetica, sans-serif;}
+        h1{color: red;}
+        h2 {color: blue;}
+           h2 {color: blueviolet;}
+           h1,h2 {text-align: center;}
+        #logo {width: 250px;}
+        #parrafo-logo {text-align: center;}
+        .advertencia {padding: 5px; color: yellow;background-color: red;}
+        .boton {background-color: blue;color: white;border-radius: 10px; padding: 10px;text-decoration: none;}
